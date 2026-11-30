@@ -1,25 +1,25 @@
 {
   "org": "ultralytics",
-  "total_stars": 140504,
-  "total_forks": 33965,
-  "total_issues": 25814,
-  "total_pull_requests": 19045,
+  "total_stars": 140540,
+  "total_forks": 33985,
+  "total_issues": 25816,
+  "total_pull_requests": 19084,
   "total_contributors": 1237,
   "public_repos": 52,
-  "timestamp": "2026-11-29T02:19:19.649386Z",
+  "timestamp": "2026-11-30T02:20:29.311552Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 63825,
-      "forks": 12054,
-      "issues": 13018,
-      "pull_requests": 8630,
+      "stars": 63852,
+      "forks": 12059,
+      "issues": 13020,
+      "pull_requests": 8637,
       "contributors": 502
     },
     {
       "name": "yolov5",
-      "stars": 58321,
-      "forks": 17429,
+      "stars": 58329,
+      "forks": 17444,
       "issues": 9428,
       "pull_requests": 3072,
       "contributors": 355
@@ -53,7 +53,7 @@
       "stars": 538,
       "forks": 107,
       "issues": 54,
-      "pull_requests": 291,
+      "pull_requests": 295,
       "contributors": 14
     },
     {
@@ -61,7 +61,7 @@
       "stars": 520,
       "forks": 176,
       "issues": 242,
-      "pull_requests": 377,
+      "pull_requests": 379,
       "contributors": 30
     },
     {
@@ -98,10 +98,10 @@
     },
     {
       "name": "inference",
-      "stars": 233,
+      "stars": 234,
       "forks": 32,
       "issues": 13,
-      "pull_requests": 646,
+      "pull_requests": 649,
       "contributors": 8
     },
     {
@@ -133,7 +133,7 @@
       "stars": 129,
       "forks": 19,
       "issues": 13,
-      "pull_requests": 948,
+      "pull_requests": 953,
       "contributors": 16
     },
     {
@@ -141,7 +141,7 @@
       "stars": 125,
       "forks": 5,
       "issues": 1,
-      "pull_requests": 116,
+      "pull_requests": 119,
       "contributors": 7
     },
     {
@@ -157,7 +157,7 @@
       "stars": 103,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 540,
+      "pull_requests": 541,
       "contributors": 6
     },
     {
@@ -197,7 +197,7 @@
       "stars": 89,
       "forks": 10,
       "issues": 1,
-      "pull_requests": 108,
+      "pull_requests": 111,
       "contributors": 5
     },
     {
@@ -237,7 +237,7 @@
       "stars": 79,
       "forks": 4,
       "issues": 1,
-      "pull_requests": 66,
+      "pull_requests": 67,
       "contributors": 4
     },
     {
@@ -245,7 +245,7 @@
       "stars": 79,
       "forks": 2,
       "issues": 0,
-      "pull_requests": 131,
+      "pull_requests": 132,
       "contributors": 5
     },
     {
@@ -357,7 +357,7 @@
       "stars": 72,
       "forks": 1,
       "issues": 0,
-      "pull_requests": 23,
+      "pull_requests": 24,
       "contributors": 4
     },
     {
@@ -397,7 +397,7 @@
       "stars": 42,
       "forks": 7,
       "issues": 31,
-      "pull_requests": 267,
+      "pull_requests": 274,
       "contributors": 9
     },
     {
@@ -413,7 +413,7 @@
       "stars": 21,
       "forks": 2,
       "issues": 0,
-      "pull_requests": 169,
+      "pull_requests": 170,
       "contributors": 4
     },
     {
