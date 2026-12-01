@@ -1,35 +1,35 @@
 {
   "org": "ultralytics",
-  "total_stars": 140540,
+  "total_stars": 140586,
   "total_forks": 33985,
-  "total_issues": 25816,
-  "total_pull_requests": 19084,
-  "total_contributors": 1237,
+  "total_issues": 25817,
+  "total_pull_requests": 19136,
+  "total_contributors": 1240,
   "public_repos": 52,
-  "timestamp": "2026-11-30T02:20:29.311552Z",
+  "timestamp": "2026-12-01T02:25:59.381787Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 63852,
-      "forks": 12059,
-      "issues": 13020,
-      "pull_requests": 8637,
-      "contributors": 502
+      "stars": 63887,
+      "forks": 12062,
+      "issues": 13021,
+      "pull_requests": 8660,
+      "contributors": 504
     },
     {
       "name": "yolov5",
-      "stars": 58329,
-      "forks": 17444,
+      "stars": 58336,
+      "forks": 17441,
       "issues": 9428,
-      "pull_requests": 3072,
-      "contributors": 355
+      "pull_requests": 3076,
+      "contributors": 356
     },
     {
       "name": "yolov3",
       "stars": 10648,
-      "forks": 3404,
+      "forks": 3403,
       "issues": 1826,
-      "pull_requests": 625,
+      "pull_requests": 628,
       "contributors": 55
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "name": "assets",
-      "stars": 712,
+      "stars": 711,
       "forks": 55,
       "issues": 9,
       "pull_requests": 174,
@@ -50,7 +50,7 @@
     },
     {
       "name": "yolo-ios-app",
-      "stars": 538,
+      "stars": 537,
       "forks": 107,
       "issues": 54,
       "pull_requests": 295,
@@ -58,7 +58,7 @@
     },
     {
       "name": "yolo-flutter-app",
-      "stars": 520,
+      "stars": 519,
       "forks": 176,
       "issues": 242,
       "pull_requests": 379,
@@ -90,7 +90,7 @@
     },
     {
       "name": "notebooks",
-      "stars": 251,
+      "stars": 252,
       "forks": 56,
       "issues": 0,
       "pull_requests": 121,
@@ -99,14 +99,14 @@
     {
       "name": "inference",
       "stars": 234,
-      "forks": 32,
+      "forks": 33,
       "issues": 13,
-      "pull_requests": 649,
+      "pull_requests": 657,
       "contributors": 8
     },
     {
       "name": "yolo26",
-      "stars": 190,
+      "stars": 192,
       "forks": 24,
       "issues": 0,
       "pull_requests": 12,
@@ -125,7 +125,7 @@
       "stars": 136,
       "forks": 14,
       "issues": 7,
-      "pull_requests": 382,
+      "pull_requests": 383,
       "contributors": 12
     },
     {
@@ -145,20 +145,20 @@
       "contributors": 7
     },
     {
+      "name": "stars",
+      "stars": 104,
+      "forks": 6,
+      "issues": 0,
+      "pull_requests": 542,
+      "contributors": 6
+    },
+    {
       "name": "hub-sdk",
       "stars": 104,
       "forks": 5,
       "issues": 3,
       "pull_requests": 336,
       "contributors": 12
-    },
-    {
-      "name": "stars",
-      "stars": 103,
-      "forks": 6,
-      "issues": 0,
-      "pull_requests": 541,
-      "contributors": 6
     },
     {
       "name": "kinect",
@@ -189,7 +189,7 @@
       "stars": 90,
       "forks": 32,
       "issues": 3,
-      "pull_requests": 378,
+      "pull_requests": 380,
       "contributors": 38
     },
     {
@@ -201,19 +201,19 @@
       "contributors": 5
     },
     {
+      "name": ".github",
+      "stars": 85,
+      "forks": 8,
+      "issues": 3,
+      "pull_requests": 75,
+      "contributors": 4
+    },
+    {
       "name": "functions-matlab",
       "stars": 84,
       "forks": 18,
       "issues": 2,
       "pull_requests": 33,
-      "contributors": 4
-    },
-    {
-      "name": ".github",
-      "stars": 84,
-      "forks": 8,
-      "issues": 3,
-      "pull_requests": 75,
       "contributors": 4
     },
     {
@@ -245,7 +245,7 @@
       "stars": 79,
       "forks": 2,
       "issues": 0,
-      "pull_requests": 132,
+      "pull_requests": 133,
       "contributors": 5
     },
     {
@@ -261,7 +261,7 @@
       "stars": 78,
       "forks": 4,
       "issues": 0,
-      "pull_requests": 53,
+      "pull_requests": 54,
       "contributors": 5
     },
     {
@@ -298,7 +298,7 @@
     },
     {
       "name": "yolov8",
-      "stars": 74,
+      "stars": 75,
       "forks": 9,
       "issues": 0,
       "pull_requests": 12,
@@ -386,7 +386,7 @@
     },
     {
       "name": "yolo11",
-      "stars": 50,
+      "stars": 51,
       "forks": 2,
       "issues": 0,
       "pull_requests": 12,
@@ -397,7 +397,7 @@
       "stars": 42,
       "forks": 7,
       "issues": 31,
-      "pull_requests": 274,
+      "pull_requests": 277,
       "contributors": 9
     },
     {
@@ -413,7 +413,7 @@
       "stars": 21,
       "forks": 2,
       "issues": 0,
-      "pull_requests": 170,
+      "pull_requests": 173,
       "contributors": 4
     },
     {
@@ -421,7 +421,7 @@
       "stars": 19,
       "forks": 1,
       "issues": 0,
-      "pull_requests": 62,
+      "pull_requests": 64,
       "contributors": 3
     }
   ]
