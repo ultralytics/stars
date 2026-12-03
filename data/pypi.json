@@ -1,56 +1,56 @@
 {
-  "total_downloads": 358949291,
-  "total_last_month": 12813191,
-  "timestamp": "2026-12-02T02:26:11.703447Z",
+  "total_downloads": 359512880,
+  "total_last_month": 12937369,
+  "timestamp": "2026-12-03T02:26:50.514813Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 228876,
-      "last_week": 1299910,
-      "last_month": 5252867,
-      "total": 231841937
+      "last_day": 236465,
+      "last_week": 1342998,
+      "last_month": 5309753,
+      "total": 232085631
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 435,
-      "last_week": 1547,
-      "last_month": 3880,
-      "total": 333835
+      "last_day": 295,
+      "last_week": 1804,
+      "last_month": 4089,
+      "total": 334896
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 187194,
-      "last_week": 1040204,
-      "last_month": 4826510,
-      "total": 117134297
+      "last_day": 210668,
+      "last_week": 1089418,
+      "last_month": 4860513,
+      "total": 117332251
     },
     {
       "package": "hub-sdk",
-      "last_day": 315,
-      "last_week": 1750,
-      "last_month": 8082,
-      "total": 1305879
+      "last_day": 257,
+      "last_week": 1717,
+      "last_month": 7855,
+      "total": 1306209
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 18,
-      "last_week": 356,
-      "last_month": 1941,
-      "total": 336427
+      "last_day": 46,
+      "last_week": 297,
+      "last_month": 1956,
+      "total": 336451
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 0,
-      "last_week": 20,
+      "last_day": 1,
+      "last_week": 21,
       "last_month": 173,
-      "total": 7410
+      "total": 7416
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 114753,
-      "last_week": 595116,
-      "last_month": 2719738,
-      "total": 7989506
+      "last_day": 119686,
+      "last_week": 623597,
+      "last_month": 2753030,
+      "total": 8110026
     }
   ]
 }
