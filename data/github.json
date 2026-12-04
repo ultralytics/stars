@@ -1,41 +1,41 @@
 {
   "org": "ultralytics",
-  "total_stars": 140811,
-  "total_forks": 33981,
+  "total_stars": 140867,
+  "total_forks": 33985,
   "total_issues": 25819,
-  "total_pull_requests": 19224,
+  "total_pull_requests": 19247,
   "total_contributors": 1244,
   "public_repos": 52,
-  "timestamp": "2026-12-03T02:26:29.895744Z",
+  "timestamp": "2026-12-04T02:20:42.705154Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 63944,
-      "forks": 12064,
+      "stars": 63988,
+      "forks": 12070,
       "issues": 13022,
-      "pull_requests": 8706,
+      "pull_requests": 8725,
       "contributors": 507
     },
     {
       "name": "yolov5",
-      "stars": 58346,
-      "forks": 17435,
+      "stars": 58353,
+      "forks": 17433,
       "issues": 9429,
       "pull_requests": 3084,
       "contributors": 356
     },
     {
       "name": "yolov3",
-      "stars": 10654,
-      "forks": 3402,
+      "stars": 10653,
+      "forks": 3401,
       "issues": 1826,
       "pull_requests": 634,
       "contributors": 55
     },
     {
       "name": "JSON2YOLO",
-      "stars": 1247,
-      "forks": 260,
+      "stars": 1248,
+      "forks": 259,
       "issues": 65,
       "pull_requests": 80,
       "contributors": 9
@@ -45,7 +45,7 @@
       "stars": 716,
       "forks": 55,
       "issues": 9,
-      "pull_requests": 175,
+      "pull_requests": 176,
       "contributors": 20
     },
     {
@@ -98,15 +98,15 @@
     },
     {
       "name": "inference",
-      "stars": 239,
-      "forks": 33,
+      "stars": 240,
+      "forks": 34,
       "issues": 13,
       "pull_requests": 661,
       "contributors": 8
     },
     {
       "name": "yolo26",
-      "stars": 195,
+      "stars": 196,
       "forks": 24,
       "issues": 0,
       "pull_requests": 12,
@@ -125,7 +125,7 @@
       "stars": 139,
       "forks": 14,
       "issues": 7,
-      "pull_requests": 385,
+      "pull_requests": 386,
       "contributors": 12
     },
     {
@@ -149,7 +149,7 @@
       "stars": 107,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 545,
+      "pull_requests": 546,
       "contributors": 6
     },
     {
@@ -161,20 +161,20 @@
       "contributors": 12
     },
     {
+      "name": "mkdocs",
+      "stars": 96,
+      "forks": 2,
+      "issues": 7,
+      "pull_requests": 208,
+      "contributors": 7
+    },
+    {
       "name": "kinect",
       "stars": 95,
       "forks": 8,
       "issues": 2,
       "pull_requests": 33,
       "contributors": 3
-    },
-    {
-      "name": "mkdocs",
-      "stars": 95,
-      "forks": 2,
-      "issues": 7,
-      "pull_requests": 208,
-      "contributors": 7
     },
     {
       "name": "wave",
@@ -186,7 +186,7 @@
     },
     {
       "name": "handbook",
-      "stars": 93,
+      "stars": 94,
       "forks": 32,
       "issues": 3,
       "pull_requests": 384,
@@ -386,8 +386,8 @@
     },
     {
       "name": "yolo11",
-      "stars": 54,
-      "forks": 2,
+      "stars": 55,
+      "forks": 3,
       "issues": 0,
       "pull_requests": 12,
       "contributors": 3
@@ -413,7 +413,7 @@
       "stars": 24,
       "forks": 3,
       "issues": 0,
-      "pull_requests": 176,
+      "pull_requests": 177,
       "contributors": 4
     },
     {
