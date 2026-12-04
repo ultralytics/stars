@@ -1,56 +1,56 @@
 {
-  "total_downloads": 359512880,
-  "total_last_month": 12937369,
-  "timestamp": "2026-12-03T02:26:50.514813Z",
+  "total_downloads": 360091348,
+  "total_last_month": 12974216,
+  "timestamp": "2026-12-04T02:20:53.898332Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 236465,
-      "last_week": 1342998,
-      "last_month": 5309753,
-      "total": 232085631
+      "last_day": 237929,
+      "last_week": 1386733,
+      "last_month": 5347879,
+      "total": 232328273
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 295,
-      "last_week": 1804,
-      "last_month": 4089,
-      "total": 334896
+      "last_day": 109,
+      "last_week": 1854,
+      "last_month": 4075,
+      "total": 335960
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 210668,
-      "last_week": 1089418,
-      "last_month": 4860513,
-      "total": 117332251
+      "last_day": 187063,
+      "last_week": 1125258,
+      "last_month": 4851729,
+      "total": 117545584
     },
     {
       "package": "hub-sdk",
-      "last_day": 257,
-      "last_week": 1717,
-      "last_month": 7855,
-      "total": 1306209
+      "last_day": 216,
+      "last_week": 1586,
+      "last_month": 7530,
+      "total": 1306529
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 46,
-      "last_week": 297,
-      "last_month": 1956,
-      "total": 336451
+      "last_day": 55,
+      "last_week": 311,
+      "last_month": 1965,
+      "total": 336686
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 1,
-      "last_week": 21,
-      "last_month": 173,
-      "total": 7416
+      "last_day": 10,
+      "last_week": 26,
+      "last_month": 183,
+      "total": 7417
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 119686,
-      "last_week": 623597,
-      "last_month": 2753030,
-      "total": 8110026
+      "last_day": 105656,
+      "last_week": 644147,
+      "last_month": 2760855,
+      "total": 8230899
     }
   ]
 }
