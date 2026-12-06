@@ -1,56 +1,56 @@
 {
-  "total_downloads": 360642742,
-  "total_last_month": 13039254,
-  "timestamp": "2026-12-05T02:18:14.882280Z",
+  "total_downloads": 361187495,
+  "total_last_month": 12950694,
+  "timestamp": "2026-12-06T02:19:06.091884Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 221380,
-      "last_week": 1436448,
-      "last_month": 5379756,
-      "total": 232576364
+      "last_day": 152944,
+      "last_week": 1441824,
+      "last_month": 5353331,
+      "total": 232802147
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 251,
-      "last_week": 1710,
-      "last_month": 4122,
-      "total": 336641
+      "last_day": 132,
+      "last_week": 1584,
+      "last_month": 4175,
+      "total": 337787
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 189242,
-      "last_week": 1177683,
-      "last_month": 4852302,
-      "total": 117738416
+      "last_day": 129041,
+      "last_week": 1189813,
+      "last_month": 4802990,
+      "total": 117929624
     },
     {
       "package": "hub-sdk",
-      "last_day": 178,
-      "last_week": 1541,
-      "last_month": 7350,
-      "total": 1306818
+      "last_day": 187,
+      "last_week": 1577,
+      "last_month": 7156,
+      "total": 1307009
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 26,
-      "last_week": 225,
-      "last_month": 1855,
-      "total": 337101
+      "last_day": 23,
+      "last_week": 218,
+      "last_month": 1834,
+      "total": 337345
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 1,
+      "last_day": 2,
       "last_week": 19,
-      "last_month": 98,
-      "total": 7430
+      "last_month": 96,
+      "total": 7434
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 124563,
-      "last_week": 693554,
-      "last_month": 2793771,
-      "total": 8339972
+      "last_day": 75112,
+      "last_week": 703590,
+      "last_month": 2781112,
+      "total": 8466149
     }
   ]
 }
