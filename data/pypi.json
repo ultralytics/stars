@@ -1,56 +1,56 @@
 {
-  "total_downloads": 361187495,
-  "total_last_month": 12950694,
-  "timestamp": "2026-12-06T02:19:06.091884Z",
+  "total_downloads": 361552409,
+  "total_last_month": 12878615,
+  "timestamp": "2026-12-07T02:20:10.999794Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 152944,
-      "last_week": 1441824,
-      "last_month": 5353331,
-      "total": 232802147
+      "last_day": 165454,
+      "last_week": 1458972,
+      "last_month": 5335453,
+      "total": 232959951
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 132,
-      "last_week": 1584,
-      "last_month": 4175,
-      "total": 337787
+      "last_day": 182,
+      "last_week": 1573,
+      "last_month": 4284,
+      "total": 338088
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 129041,
-      "last_week": 1189813,
-      "last_month": 4802990,
-      "total": 117929624
+      "last_day": 130224,
+      "last_week": 1202102,
+      "last_month": 4757562,
+      "total": 118060400
     },
     {
       "package": "hub-sdk",
-      "last_day": 187,
-      "last_week": 1577,
-      "last_month": 7156,
-      "total": 1307009
+      "last_day": 181,
+      "last_week": 1543,
+      "last_month": 7039,
+      "total": 1307205
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 23,
-      "last_week": 218,
-      "last_month": 1834,
-      "total": 337345
+      "last_day": 16,
+      "last_week": 214,
+      "last_month": 1823,
+      "total": 337377
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 2,
+      "last_day": 1,
       "last_week": 19,
-      "last_month": 96,
-      "total": 7434
+      "last_month": 92,
+      "total": 7462
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 75112,
-      "last_week": 703590,
-      "last_month": 2781112,
-      "total": 8466149
+      "last_day": 83476,
+      "last_week": 719555,
+      "last_month": 2772362,
+      "total": 8541926
     }
   ]
 }
