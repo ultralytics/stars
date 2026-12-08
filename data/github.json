@@ -1,40 +1,40 @@
 {
   "org": "ultralytics",
-  "total_stars": 140980,
-  "total_forks": 33995,
-  "total_issues": 25823,
-  "total_pull_requests": 19315,
-  "total_contributors": 1247,
+  "total_stars": 141120,
+  "total_forks": 33997,
+  "total_issues": 25827,
+  "total_pull_requests": 19354,
+  "total_contributors": 1252,
   "public_repos": 52,
-  "timestamp": "2026-12-07T02:19:58.809328Z",
+  "timestamp": "2026-12-08T02:19:11.660870Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64038,
-      "forks": 12081,
-      "issues": 13025,
-      "pull_requests": 8763,
-      "contributors": 509
+      "stars": 64069,
+      "forks": 12084,
+      "issues": 13029,
+      "pull_requests": 8790,
+      "contributors": 512
     },
     {
       "name": "yolov5",
-      "stars": 58356,
-      "forks": 17427,
+      "stars": 58359,
+      "forks": 17426,
       "issues": 9429,
-      "pull_requests": 3085,
-      "contributors": 356
+      "pull_requests": 3086,
+      "contributors": 357
     },
     {
       "name": "yolov3",
-      "stars": 10654,
+      "stars": 10655,
       "forks": 3402,
       "issues": 1827,
       "pull_requests": 635,
-      "contributors": 55
+      "contributors": 56
     },
     {
       "name": "JSON2YOLO",
-      "stars": 1249,
+      "stars": 1251,
       "forks": 259,
       "issues": 65,
       "pull_requests": 80,
@@ -42,7 +42,7 @@
     },
     {
       "name": "assets",
-      "stars": 718,
+      "stars": 721,
       "forks": 55,
       "issues": 9,
       "pull_requests": 176,
@@ -50,7 +50,7 @@
     },
     {
       "name": "yolo-ios-app",
-      "stars": 541,
+      "stars": 543,
       "forks": 108,
       "issues": 54,
       "pull_requests": 295,
@@ -58,7 +58,7 @@
     },
     {
       "name": "yolo-flutter-app",
-      "stars": 523,
+      "stars": 525,
       "forks": 177,
       "issues": 242,
       "pull_requests": 380,
@@ -66,7 +66,7 @@
     },
     {
       "name": "xview-yolov3",
-      "stars": 357,
+      "stars": 359,
       "forks": 58,
       "issues": 31,
       "pull_requests": 54,
@@ -74,7 +74,7 @@
     },
     {
       "name": "flickr_scraper",
-      "stars": 309,
+      "stars": 311,
       "forks": 67,
       "issues": 11,
       "pull_requests": 49,
@@ -82,7 +82,7 @@
     },
     {
       "name": "hub",
-      "stars": 258,
+      "stars": 260,
       "forks": 18,
       "issues": 1026,
       "pull_requests": 263,
@@ -90,7 +90,7 @@
     },
     {
       "name": "notebooks",
-      "stars": 256,
+      "stars": 258,
       "forks": 56,
       "issues": 0,
       "pull_requests": 122,
@@ -98,15 +98,15 @@
     },
     {
       "name": "inference",
-      "stars": 241,
+      "stars": 244,
       "forks": 34,
       "issues": 13,
-      "pull_requests": 664,
+      "pull_requests": 669,
       "contributors": 8
     },
     {
       "name": "yolo26",
-      "stars": 198,
+      "stars": 202,
       "forks": 25,
       "issues": 0,
       "pull_requests": 12,
@@ -114,7 +114,7 @@
     },
     {
       "name": "velocity",
-      "stars": 152,
+      "stars": 154,
       "forks": 25,
       "issues": 10,
       "pull_requests": 140,
@@ -122,7 +122,7 @@
     },
     {
       "name": "docs",
-      "stars": 140,
+      "stars": 142,
       "forks": 14,
       "issues": 7,
       "pull_requests": 386,
@@ -130,7 +130,7 @@
     },
     {
       "name": "actions",
-      "stars": 133,
+      "stars": 135,
       "forks": 19,
       "issues": 13,
       "pull_requests": 960,
@@ -138,7 +138,7 @@
     },
     {
       "name": "llm",
-      "stars": 129,
+      "stars": 131,
       "forks": 5,
       "issues": 1,
       "pull_requests": 119,
@@ -146,15 +146,15 @@
     },
     {
       "name": "stars",
-      "stars": 108,
+      "stars": 110,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 549,
+      "pull_requests": 550,
       "contributors": 6
     },
     {
       "name": "hub-sdk",
-      "stars": 108,
+      "stars": 110,
       "forks": 5,
       "issues": 3,
       "pull_requests": 336,
@@ -162,7 +162,7 @@
     },
     {
       "name": "mkdocs",
-      "stars": 97,
+      "stars": 99,
       "forks": 2,
       "issues": 7,
       "pull_requests": 208,
@@ -170,7 +170,7 @@
     },
     {
       "name": "kinect",
-      "stars": 96,
+      "stars": 98,
       "forks": 8,
       "issues": 2,
       "pull_requests": 33,
@@ -178,7 +178,7 @@
     },
     {
       "name": "wave",
-      "stars": 95,
+      "stars": 97,
       "forks": 7,
       "issues": 1,
       "pull_requests": 51,
@@ -186,15 +186,15 @@
     },
     {
       "name": "handbook",
-      "stars": 95,
+      "stars": 97,
       "forks": 32,
       "issues": 3,
-      "pull_requests": 384,
+      "pull_requests": 385,
       "contributors": 38
     },
     {
       "name": "template",
-      "stars": 93,
+      "stars": 95,
       "forks": 10,
       "issues": 1,
       "pull_requests": 111,
@@ -202,7 +202,7 @@
     },
     {
       "name": ".github",
-      "stars": 89,
+      "stars": 91,
       "forks": 8,
       "issues": 3,
       "pull_requests": 75,
@@ -210,7 +210,7 @@
     },
     {
       "name": "functions-matlab",
-      "stars": 88,
+      "stars": 90,
       "forks": 18,
       "issues": 2,
       "pull_requests": 33,
@@ -218,7 +218,7 @@
     },
     {
       "name": "iSky",
-      "stars": 86,
+      "stars": 88,
       "forks": 6,
       "issues": 0,
       "pull_requests": 28,
@@ -226,15 +226,23 @@
     },
     {
       "name": "source-trace",
-      "stars": 84,
+      "stars": 86,
       "forks": 2,
       "issues": 0,
       "pull_requests": 27,
       "contributors": 3
     },
     {
+      "name": "yolov8",
+      "stars": 86,
+      "forks": 9,
+      "issues": 0,
+      "pull_requests": 12,
+      "contributors": 3
+    },
+    {
       "name": "autoimport",
-      "stars": 83,
+      "stars": 85,
       "forks": 4,
       "issues": 1,
       "pull_requests": 67,
@@ -242,47 +250,31 @@
     },
     {
       "name": "template-rust",
-      "stars": 83,
+      "stars": 85,
       "forks": 2,
       "issues": 0,
       "pull_requests": 133,
       "contributors": 5
     },
     {
-      "name": "xview-docker",
-      "stars": 82,
-      "forks": 3,
-      "issues": 0,
-      "pull_requests": 34,
-      "contributors": 3
-    },
-    {
       "name": "replicate",
-      "stars": 82,
+      "stars": 84,
       "forks": 4,
       "issues": 0,
       "pull_requests": 54,
       "contributors": 5
     },
     {
-      "name": "yolov8",
-      "stars": 82,
-      "forks": 9,
+      "name": "xview-docker",
+      "stars": 83,
+      "forks": 3,
       "issues": 0,
-      "pull_requests": 12,
-      "contributors": 3
-    },
-    {
-      "name": "petsys",
-      "stars": 79,
-      "forks": 2,
-      "issues": 4,
-      "pull_requests": 36,
+      "pull_requests": 34,
       "contributors": 3
     },
     {
       "name": "mnist",
-      "stars": 79,
+      "stars": 81,
       "forks": 5,
       "issues": 0,
       "pull_requests": 33,
@@ -290,7 +282,7 @@
     },
     {
       "name": "pre-commit",
-      "stars": 79,
+      "stars": 81,
       "forks": 1,
       "issues": 0,
       "pull_requests": 34,
@@ -298,23 +290,23 @@
     },
     {
       "name": "yoloe_data_engine",
-      "stars": 79,
+      "stars": 81,
       "forks": 2,
       "issues": 0,
       "pull_requests": 10,
       "contributors": 3
     },
     {
-      "name": "agm2015",
-      "stars": 77,
-      "forks": 1,
-      "issues": 0,
-      "pull_requests": 31,
+      "name": "petsys",
+      "stars": 80,
+      "forks": 2,
+      "issues": 4,
+      "pull_requests": 36,
       "contributors": 3
     },
     {
       "name": "miniTimeCube",
-      "stars": 77,
+      "stars": 79,
       "forks": 2,
       "issues": 0,
       "pull_requests": 30,
@@ -322,7 +314,7 @@
     },
     {
       "name": "nudar",
-      "stars": 77,
+      "stars": 79,
       "forks": 2,
       "issues": 0,
       "pull_requests": 31,
@@ -330,7 +322,7 @@
     },
     {
       "name": "magellan",
-      "stars": 76,
+      "stars": 78,
       "forks": 2,
       "issues": 0,
       "pull_requests": 27,
@@ -338,7 +330,7 @@
     },
     {
       "name": "msvm",
-      "stars": 76,
+      "stars": 78,
       "forks": 3,
       "issues": 0,
       "pull_requests": 29,
@@ -346,15 +338,23 @@
     },
     {
       "name": "ntc",
-      "stars": 76,
+      "stars": 78,
       "forks": 1,
       "issues": 0,
       "pull_requests": 30,
       "contributors": 3
     },
     {
+      "name": "agm2015",
+      "stars": 78,
+      "forks": 1,
+      "issues": 0,
+      "pull_requests": 31,
+      "contributors": 3
+    },
+    {
       "name": "profile",
-      "stars": 76,
+      "stars": 78,
       "forks": 1,
       "issues": 0,
       "pull_requests": 24,
@@ -362,7 +362,7 @@
     },
     {
       "name": "sandd",
-      "stars": 75,
+      "stars": 77,
       "forks": 1,
       "issues": 0,
       "pull_requests": 28,
@@ -370,7 +370,7 @@
     },
     {
       "name": "ultralytics-ios-podspecs",
-      "stars": 75,
+      "stars": 77,
       "forks": 1,
       "issues": 0,
       "pull_requests": 26,
@@ -378,7 +378,7 @@
     },
     {
       "name": "ios_screenshots",
-      "stars": 74,
+      "stars": 76,
       "forks": 1,
       "issues": 1,
       "pull_requests": 30,
@@ -386,39 +386,39 @@
     },
     {
       "name": "yolo11",
-      "stars": 58,
+      "stars": 61,
       "forks": 3,
       "issues": 0,
       "pull_requests": 12,
       "contributors": 3
     },
     {
-      "name": "lite",
-      "stars": 47,
-      "forks": 7,
-      "issues": 31,
-      "pull_requests": 288,
-      "contributors": 9
-    },
-    {
       "name": "skills",
-      "stars": 47,
+      "stars": 50,
       "forks": 0,
       "issues": 1,
-      "pull_requests": 52,
+      "pull_requests": 53,
       "contributors": 4
     },
     {
+      "name": "lite",
+      "stars": 49,
+      "forks": 7,
+      "issues": 31,
+      "pull_requests": 289,
+      "contributors": 9
+    },
+    {
       "name": "sdk",
-      "stars": 26,
+      "stars": 29,
       "forks": 3,
       "issues": 0,
-      "pull_requests": 182,
+      "pull_requests": 184,
       "contributors": 5
     },
     {
       "name": "openapi",
-      "stars": 24,
+      "stars": 27,
       "forks": 1,
       "issues": 0,
       "pull_requests": 64,
