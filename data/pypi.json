@@ -1,56 +1,56 @@
 {
-  "total_downloads": 362523125,
-  "total_last_month": 13268136,
-  "timestamp": "2026-12-09T02:18:37.303374Z",
+  "total_downloads": 363050591,
+  "total_last_month": 13295989,
+  "timestamp": "2026-12-10T02:24:33.303858Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 207975,
-      "last_week": 1454598,
-      "last_month": 5521567,
-      "total": 233374477
+      "last_day": 202956,
+      "last_week": 1421089,
+      "last_month": 5548313,
+      "total": 233603199
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 65,
-      "last_week": 1129,
-      "last_month": 4196,
-      "total": 338792
+      "last_day": 108,
+      "last_week": 942,
+      "last_month": 4251,
+      "total": 339341
     },
     {
       "package": "ultralytics-thop",
       "last_day": 183308,
       "last_week": 1227488,
       "last_month": 4888681,
-      "total": 118395634
+      "total": 118586801
     },
     {
       "package": "hub-sdk",
-      "last_day": 191,
-      "last_week": 1401,
-      "last_month": 7137,
-      "total": 1307591
+      "last_day": 222,
+      "last_week": 1366,
+      "last_month": 7065,
+      "total": 1307841
     },
     {
       "package": "mkdocs-ultralytics-plugin",
       "last_day": 33,
       "last_week": 242,
       "last_month": 1802,
-      "total": 337632
+      "total": 337839
     },
     {
       "package": "ultralytics-autoimport",
       "last_day": 1,
       "last_week": 16,
       "last_month": 90,
-      "total": 7483
+      "total": 7487
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 102211,
-      "last_week": 741695,
-      "last_month": 2844663,
-      "total": 8761516
+      "last_day": 99725,
+      "last_week": 721734,
+      "last_month": 2845787,
+      "total": 8868083
     }
   ]
 }
