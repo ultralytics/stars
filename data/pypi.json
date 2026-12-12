@@ -1,56 +1,56 @@
 {
-  "total_downloads": 363575002,
-  "total_last_month": 13353944,
-  "timestamp": "2026-12-11T02:22:54.171256Z",
+  "total_downloads": 364169401,
+  "total_last_month": 13334096,
+  "timestamp": "2026-12-12T02:21:31.884347Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 222552,
-      "last_week": 1405712,
-      "last_month": 5572286,
-      "total": 233824388
+      "last_day": 186547,
+      "last_week": 1370879,
+      "last_month": 5571453,
+      "total": 234076915
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 192,
-      "last_week": 1025,
-      "last_month": 4347,
-      "total": 339528
+      "last_day": 86,
+      "last_week": 860,
+      "last_month": 4231,
+      "total": 340682
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 201588,
-      "last_week": 1207426,
-      "last_month": 4906604,
-      "total": 118779379
+      "last_day": 167739,
+      "last_week": 1185923,
+      "last_month": 4896884,
+      "total": 118990123
     },
     {
       "package": "hub-sdk",
-      "last_day": 268,
-      "last_week": 1418,
-      "last_month": 6959,
-      "total": 1308079
+      "last_day": 302,
+      "last_week": 1542,
+      "last_month": 6827,
+      "total": 1308355
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 46,
-      "last_week": 213,
-      "last_month": 1341,
-      "total": 337873
+      "last_day": 35,
+      "last_week": 222,
+      "last_month": 1312,
+      "total": 337924
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 3,
-      "last_week": 8,
+      "last_day": 2,
+      "last_week": 9,
       "last_month": 84,
-      "total": 7489
+      "total": 7525
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 121679,
-      "last_week": 737757,
-      "last_month": 2862323,
-      "total": 8978266
+      "last_day": 94315,
+      "last_week": 707509,
+      "last_month": 2853305,
+      "total": 9107877
     }
   ]
 }
