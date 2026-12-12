@@ -1,32 +1,32 @@
 {
   "org": "ultralytics",
-  "total_stars": 141246,
+  "total_stars": 141284,
   "total_forks": 34004,
-  "total_issues": 25837,
-  "total_pull_requests": 19447,
-  "total_contributors": 1256,
+  "total_issues": 25839,
+  "total_pull_requests": 19474,
+  "total_contributors": 1258,
   "public_repos": 52,
-  "timestamp": "2026-12-11T02:22:42.357517Z",
+  "timestamp": "2026-12-12T02:21:18.805704Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64171,
+      "stars": 64199,
       "forks": 12092,
-      "issues": 13036,
-      "pull_requests": 8851,
-      "contributors": 515
+      "issues": 13037,
+      "pull_requests": 8872,
+      "contributors": 517
     },
     {
       "name": "yolov5",
-      "stars": 58376,
-      "forks": 17421,
+      "stars": 58381,
+      "forks": 17419,
       "issues": 9429,
       "pull_requests": 3086,
       "contributors": 357
     },
     {
       "name": "yolov3",
-      "stars": 10657,
+      "stars": 10658,
       "forks": 3401,
       "issues": 1827,
       "pull_requests": 635,
@@ -51,14 +51,14 @@
     {
       "name": "yolo-ios-app",
       "stars": 544,
-      "forks": 109,
+      "forks": 110,
       "issues": 56,
       "pull_requests": 297,
       "contributors": 14
     },
     {
       "name": "yolo-flutter-app",
-      "stars": 525,
+      "stars": 526,
       "forks": 178,
       "issues": 242,
       "pull_requests": 380,
@@ -98,8 +98,8 @@
     },
     {
       "name": "inference",
-      "stars": 246,
-      "forks": 35,
+      "stars": 249,
+      "forks": 36,
       "issues": 13,
       "pull_requests": 683,
       "contributors": 9
@@ -133,7 +133,7 @@
       "stars": 135,
       "forks": 19,
       "issues": 13,
-      "pull_requests": 960,
+      "pull_requests": 962,
       "contributors": 16
     },
     {
@@ -149,7 +149,7 @@
       "stars": 110,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 553,
+      "pull_requests": 554,
       "contributors": 6
     },
     {
@@ -161,20 +161,20 @@
       "contributors": 12
     },
     {
-      "name": "kinect",
-      "stars": 99,
-      "forks": 8,
-      "issues": 2,
-      "pull_requests": 33,
-      "contributors": 3
-    },
-    {
       "name": "mkdocs",
       "stars": 99,
       "forks": 2,
       "issues": 7,
       "pull_requests": 208,
       "contributors": 7
+    },
+    {
+      "name": "kinect",
+      "stars": 98,
+      "forks": 8,
+      "issues": 2,
+      "pull_requests": 33,
+      "contributors": 3
     },
     {
       "name": "wave",
@@ -394,10 +394,10 @@
     },
     {
       "name": "skills",
-      "stars": 50,
+      "stars": 51,
       "forks": 0,
-      "issues": 1,
-      "pull_requests": 53,
+      "issues": 2,
+      "pull_requests": 54,
       "contributors": 4
     },
     {
@@ -413,7 +413,7 @@
       "stars": 29,
       "forks": 3,
       "issues": 1,
-      "pull_requests": 189,
+      "pull_requests": 191,
       "contributors": 5
     },
     {
