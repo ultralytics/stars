@@ -1,7 +1,5 @@
 # AGENTS.md
 
-Repository guidance for coding agents. `CLAUDE.md` is a symlink to this file.
-
 ## Core Principles (CRITICAL)
 
 **Less is more. The simplest solution is the best solution.** The action hierarchy for every change: **Delete > Replace > Add**.
@@ -26,40 +24,35 @@ After opening a PR:
 4. Never fight other commits: Ultralytics Actions pushes auto-format and header commits, and multiple users may work on the same PR. `git pull --rebase` before pushing; never reset or revert commits you did not author.
 5. After the PR merges, clean up: remove local worktrees and branches for it, then `git checkout main && git pull`.
 
-## Commands and validation
+## Commands
 
 ```bash
-uv venv
-source .venv/bin/activate
+uv venv && source .venv/bin/activate
 uv pip install -r requirements.txt
 python -m compileall -q fetch_stats.py utils.py count_stars.py
 ```
 
-There is no unit-test suite and PR workflows never execute the fetchers. Syntax checks do not validate API behavior. For collection changes, exercise the affected fetcher with an explicit temporary output path and inspect the result; `fetch_stats.py` is safe to import. Preserve existing data for fallback validation. Read `.github/workflows/analytics.yml` before running the daily pipeline; dispatch it only on `main`.
+No test suite, and PR CI (`format.yml`) never runs the fetchers. Validate collection changes by calling the affected `fetch_*` function with a temporary output path (`fetch_stats.py` is safe to import). The daily job runs on the runner's newest Python (`pandas>=3.1` needs 3.11+), while the bot's Ruff lints at `--target-version py38` with `FA` rules, so modules with `X | None` or `list[...]` annotations keep `from __future__ import annotations`.
 
 ## Where to look
 
-- Daily collection and summary → `fetch_stats.py`.
-- HTTP, fallback merge, JSON output → `utils.py`.
-- Historical star counting → `count_stars.py`.
-- Scheduled data PRs → `.github/workflows/analytics.yml`.
+- Daily collection, per-source fetchers, `summary.json` → `fetch_stats.py`.
+- HTTP retry, fallback merge (`safe_merge`), JSON read/write → `utils.py`.
+- Historical star counting CLI → `count_stars.py`.
+- Daily data PRs → `.github/workflows/analytics.yml`.
 
 ## Conventions
 
-- Every source file starts with the `# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license` header — Ultralytics Actions adds it automatically; don't add or revert it manually.
-- Google-style docstrings and Prettier-formatted YAML/JSON/Markdown, enforced by the Ultralytics Actions bot on PRs — don't fight its auto-format commits.
-- `data/*.json` files are bot-committed daily by `UltralyticsAssistant` ("Update Ultralytics analytics" PRs) — never hand-edit them, and expect them to have moved on `main` if a branch lives past 02:07 UTC.
-- Dependencies are floor-pinned in `requirements.txt` and bumped monthly by Dependabot (`.github/dependabot.yml`); there is no version-bump or publish step to maintain.
-- The bot's Ruff pass runs pyupgrade at `--target-version py38`; `fetch_stats.py` and `utils.py` use `from __future__ import annotations` so their `str | None` / `dict | None` annotations stay valid there — keep that import in any new module that uses PEP 604 unions.
-- Every source follows one shape: `existing = read_json(output)` → fetch → `safe_merge(new, existing, keys, label, allow_zero=...)` → `write_json(output, new)` → return the dict. New sources copy this shape inside `fetch_stats.py`; do not add a second helper module.
-- `write_json` emits `indent=2`, `ensure_ascii=False`, a trailing newline, and `allow_nan=False` (NaN/Inf are sanitized to 0), which already matches the bot's Prettier output — daily data PRs carry exactly one commit.
-- Configuration is read with `os.getenv` only; nothing loads `.env` files. `ORG` changes just the GitHub organization, not the PyPI list, GA property, subreddit, Platform endpoint, or output filenames.
+- `data/*.json` is committed daily (02:07 UTC) by `UltralyticsAssistant` "Update Ultralytics analytics" PRs; never hand-edit it.
+- Each source follows one shape: `existing = read_json(output)` → fetch → `safe_merge(new, existing, keys, label, allow_zero=...)` → `write_json(output, new)` → return the dict. New sources copy it inside `fetch_stats.py`.
+- `allow_zero=False` keeps the prior value when a fetch fails or returns 0; `allow_zero=True` is for metrics where 0 is real (GA windows, issues/PRs). Don't blanket-reject zero or decreasing values.
+- `write_json` output (`indent=2`, `ensure_ascii=False`, trailing newline, NaN/Inf → 0) already matches Prettier, so data PRs get no format commit.
+- Config comes only from `os.getenv` (no `.env` loading). `ORG` changes only the GitHub org, not the PyPI list, GA property, subreddit, or Platform endpoint.
+- Dependencies are floor-pinned in `requirements.txt` and bumped by Dependabot; there is no version or publish step.
 
 ## Pitfalls
 
-- Never `gh workflow run analytics.yml --ref <feature-branch>`. The job checks out that ref, branches `analytics-*` from it, opens a PR against `main`, and `gh pr merge --squash --admin` lands it after 300 s — carrying the branch's code changes into `main` without review. Dispatch only on `main`.
-- Missing secrets locally do not zero the summary. Without `PORTAL_API_KEY`/`GA_CREDENTIALS_JSON`, `platform.json` and `google_analytics.json` are untouched and `summary.json` keeps the committed `platform_*`/`events_per_day`, printing `Warning: Keeping existing summary.<key>` — expected, not a bug. Without `PEPY_API_KEY`, each package's `total` likewise falls back to the committed value if pepy.tech rejects the request.
-- Running with a different `ORG` against the committed `data/github.json` reuses same-named repos' old values as fallbacks, because old records are matched by `name` without an `org` check.
-- `count_stars.py` ignores the `GITHUB_TOKEN` env var and reads `--token` (default: the empty `GITHUB_TOKEN = ""` constant) — never paste a token into that constant. Unauthenticated PyGithub calls hit GitHub's low anonymous rate limit, and `--save` writes personal data to an untracked `users.csv`.
-
-Choose `safe_merge(..., allow_zero=...)` deliberately: failed fetches preserve valid prior totals; zero is valid for windows such as GA reports. Do not blanket-reject zero or decreasing metrics.
+- Never `gh workflow run analytics.yml --ref <branch>` off `main`: it commits from that ref into an `analytics-*` PR against `main` and admin-merges it after 300 s, landing the branch's code unreviewed.
+- Missing secrets locally are not a bug: without `PORTAL_API_KEY`/`GA_CREDENTIALS_JSON`, `platform.json` and `google_analytics.json` are untouched and `summary.json` keeps its committed values (`Warning: Keeping existing ...`); without `PEPY_API_KEY`, per-package `total` falls back the same way if pepy.tech rejects the request. `GITHUB_TOKEN` is required.
+- Old GitHub records are matched by repo `name` only, so a run with another `ORG` against the committed `data/github.json` reuses same-named repos' values as fallbacks.
+- `count_stars.py` ignores the `GITHUB_TOKEN` env var and uses `--token` (default: the empty `GITHUB_TOKEN = ""` constant; never commit a token there). `--save` writes stargazer emails to `users.csv` in the working directory, which `.gitignore` does not cover; never commit it.
