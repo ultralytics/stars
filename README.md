@@ -13,7 +13,7 @@ Track GitHub stars, contributors, PyPI downloads, Google Analytics, Reddit, and 
 
 ## 📊 Analytics API
 
-Real-time analytics updated daily at 02:07 UTC via GitHub Actions.
+Analytics updated daily at 02:07 UTC via GitHub Actions.
 
 ### GitHub Stars & Contributors
 
@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/ultralytics/stars/main/data/github.json
 - `total_issues`: Total issues across all public repos (all-time)
 - `total_pull_requests`: Total pull requests across all public repos (all-time)
 - `total_contributors`: Sum of contributors across all repos (may include duplicates)
-- `public_repos`: Number of public repositories
+- `public_repos`: Number of public repositories counted (excludes forks and archived, disabled, locked, or mirror repos)
 - `timestamp`: Last update time (ISO 8601)
 - `repos`: Array with per-repo `name`, `stars`, `forks`, `issues`, `pull_requests`, and `contributors`
 
@@ -54,7 +54,7 @@ https://raw.githubusercontent.com/ultralytics/stars/main/data/pypi.json
 - `total_downloads`: Combined all-time downloads across all packages
 - `total_last_month`: Combined downloads across all packages (last 30 days)
 - `timestamp`: Last update time (ISO 8601)
-- `packages`: Array with per-package `last_day`, `last_week`, `last_month`, and `total` downloads
+- `packages`: Array with per-package `package`, `last_day`, `last_week`, `last_month`, and `total` downloads
 
 ### Example Usage
 
@@ -88,6 +88,7 @@ stars/
 ├── fetch_stats.py          # Unified analytics fetcher (GitHub, PyPI, GA, Reddit, Platform)
 ├── count_stars.py          # Historical star tracking script
 ├── utils.py                # Shared utilities
+├── requirements.txt        # Python dependencies
 ├── data/
 │   ├── github.json        # GitHub analytics (updated daily)
 │   ├── pypi.json          # PyPI analytics (updated daily)
@@ -97,7 +98,8 @@ stars/
 │   └── summary.json       # Combined summary (updated daily)
 └── .github/workflows/
     ├── analytics.yml       # Daily analytics update
-    └── format.yml         # Code formatting
+    ├── cla.yml             # Contributor License Agreement check
+    └── format.yml          # Code formatting
 ```
 
 ## 📈 Historical Star Tracking
