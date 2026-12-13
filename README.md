@@ -24,11 +24,11 @@ https://raw.githubusercontent.com/ultralytics/stars/main/data/github.json
 **Fields:**
 
 - `org`: GitHub organization the stats were collected for
-- `total_stars`: Total stars across all public repos
-- `total_forks`: Total forks across all public repos
-- `total_issues`: Total issues across all public repos (all-time)
-- `total_pull_requests`: Total pull requests across all public repos (all-time)
-- `total_contributors`: Sum of contributors across all repos (may include duplicates)
+- `total_stars`: Total stars across counted repos
+- `total_forks`: Total forks across counted repos
+- `total_issues`: Total issues across counted repos (all-time)
+- `total_pull_requests`: Total pull requests across counted repos (all-time)
+- `total_contributors`: Sum of contributors across counted repos (may include duplicates)
 - `public_repos`: Number of public repositories counted (excludes forks and archived, disabled, locked, or mirror repos)
 - `timestamp`: Last update time (ISO 8601)
 - `repos`: Array with per-repo `name`, `stars`, `forks`, `issues`, `pull_requests`, and `contributors`
