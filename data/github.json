@@ -1,33 +1,33 @@
 {
   "org": "ultralytics",
-  "total_stars": 141351,
-  "total_forks": 34008,
-  "total_issues": 25842,
-  "total_pull_requests": 19624,
-  "total_contributors": 1260,
+  "total_stars": 141373,
+  "total_forks": 34015,
+  "total_issues": 25844,
+  "total_pull_requests": 19663,
+  "total_contributors": 1262,
   "public_repos": 52,
-  "timestamp": "2026-12-15T02:22:39.327326Z",
+  "timestamp": "2026-12-16T02:15:33.986437Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64261,
-      "forks": 12094,
-      "issues": 13040,
-      "pull_requests": 8914,
-      "contributors": 519
+      "stars": 64281,
+      "forks": 12100,
+      "issues": 13042,
+      "pull_requests": 8944,
+      "contributors": 520
     },
     {
       "name": "yolov5",
-      "stars": 58381,
-      "forks": 17421,
+      "stars": 58377,
+      "forks": 17423,
       "issues": 9429,
-      "pull_requests": 3090,
-      "contributors": 357
+      "pull_requests": 3093,
+      "contributors": 358
     },
     {
       "name": "yolov3",
-      "stars": 10659,
-      "forks": 3400,
+      "stars": 10660,
+      "forks": 3399,
       "issues": 1827,
       "pull_requests": 639,
       "contributors": 56
@@ -98,15 +98,15 @@
     },
     {
       "name": "inference",
-      "stars": 249,
+      "stars": 250,
       "forks": 36,
       "issues": 13,
-      "pull_requests": 689,
+      "pull_requests": 691,
       "contributors": 9
     },
     {
       "name": "yolo26",
-      "stars": 207,
+      "stars": 209,
       "forks": 25,
       "issues": 0,
       "pull_requests": 13,
@@ -122,10 +122,10 @@
     },
     {
       "name": "docs",
-      "stars": 142,
+      "stars": 143,
       "forks": 14,
       "issues": 7,
-      "pull_requests": 391,
+      "pull_requests": 392,
       "contributors": 12
     },
     {
@@ -133,7 +133,7 @@
       "stars": 135,
       "forks": 19,
       "issues": 13,
-      "pull_requests": 965,
+      "pull_requests": 966,
       "contributors": 16
     },
     {
@@ -149,7 +149,7 @@
       "stars": 110,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 558,
+      "pull_requests": 559,
       "contributors": 6
     },
     {
@@ -226,7 +226,7 @@
     },
     {
       "name": "yolov8",
-      "stars": 87,
+      "stars": 88,
       "forks": 9,
       "issues": 0,
       "pull_requests": 13,
@@ -413,7 +413,7 @@
       "stars": 29,
       "forks": 3,
       "issues": 1,
-      "pull_requests": 196,
+      "pull_requests": 197,
       "contributors": 5
     },
     {
