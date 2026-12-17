@@ -6,7 +6,7 @@ import json
 import math
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import requests
@@ -117,4 +117,4 @@ def safe_merge(new_data: dict, old_data: dict, keys: tuple | list, label: str = 
 
 def get_timestamp() -> str:
     """Return ISO 8601 timestamp with Z suffix."""
-    return datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    return datetime.now(UTC).isoformat().replace("+00:00", "Z")
