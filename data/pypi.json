@@ -1,56 +1,56 @@
 {
-  "total_downloads": 366124547,
-  "total_last_month": 13391369,
-  "timestamp": "2026-12-16T02:15:44.894152Z",
+  "total_downloads": 366654084,
+  "total_last_month": 13417761,
+  "timestamp": "2026-12-17T02:17:11.211663Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 199457,
-      "last_week": 1295125,
-      "last_month": 5608184,
-      "total": 234808682
+      "last_day": 201560,
+      "last_week": 1293729,
+      "last_month": 5618625,
+      "total": 235026028
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 616,
-      "last_week": 1707,
-      "last_month": 5008,
-      "total": 346984
+      "last_day": 210,
+      "last_week": 1809,
+      "last_month": 5173,
+      "total": 347764
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 186713,
-      "last_week": 1173076,
-      "last_month": 4901141,
-      "total": 119766146
+      "last_day": 194998,
+      "last_week": 1191993,
+      "last_month": 4914833,
+      "total": 119965574
     },
     {
       "package": "hub-sdk",
-      "last_day": 398,
-      "last_week": 1706,
-      "last_month": 6636,
-      "total": 1308971
+      "last_day": 306,
+      "last_week": 1790,
+      "last_month": 6669,
+      "total": 1309395
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 231,
-      "last_week": 604,
-      "last_month": 1483,
-      "total": 341174
+      "last_day": 21,
+      "last_week": 599,
+      "last_month": 1487,
+      "total": 341463
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 18,
-      "last_week": 37,
+      "last_day": 1,
+      "last_week": 38,
       "last_month": 99,
-      "total": 7672
+      "total": 7699
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 102566,
-      "last_week": 677937,
-      "last_month": 2868818,
-      "total": 9544918
+      "last_day": 105680,
+      "last_week": 683892,
+      "last_month": 2870875,
+      "total": 9656161
     }
   ]
 }
