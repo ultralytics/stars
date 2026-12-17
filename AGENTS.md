@@ -32,7 +32,7 @@ uv pip install -r requirements.txt
 python -m compileall -q fetch_stats.py utils.py count_stars.py
 ```
 
-No test suite, and PR CI (`format.yml`) never runs the fetchers. Validate collection changes by calling the affected `fetch_*` function with a temporary output path (`fetch_stats.py` is safe to import). The daily job runs on the runner's newest Python (`pandas>=3.1` needs 3.11+), while the bot's Ruff lints at `--target-version py38` with `FA` rules, so modules with `X | None` or `list[...]` annotations keep `from __future__ import annotations`.
+No test suite, and PR CI (`format.yml`) never runs the fetchers. Validate collection changes by calling the affected `fetch_*` function with a temporary output path (`fetch_stats.py` is safe to import). The daily job runs on the runner's newest Python (`pandas>=3.1` needs 3.11+). Ruff uses native target detection.
 
 ## Where to look
 
