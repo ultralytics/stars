@@ -1,56 +1,56 @@
 {
-  "total_downloads": 366654084,
-  "total_last_month": 13417761,
-  "timestamp": "2026-12-17T02:17:11.211663Z",
+  "total_downloads": 367192914,
+  "total_last_month": 13371806,
+  "timestamp": "2026-12-18T02:16:39.980358Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 201560,
-      "last_week": 1293729,
-      "last_month": 5618625,
-      "total": 235026028
+      "last_day": 194649,
+      "last_week": 1265826,
+      "last_month": 5599644,
+      "total": 235244253
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 210,
-      "last_week": 1809,
-      "last_month": 5173,
-      "total": 347764
+      "last_day": 246,
+      "last_week": 1863,
+      "last_month": 5349,
+      "total": 348402
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 194998,
-      "last_week": 1191993,
-      "last_month": 4914833,
-      "total": 119965574
+      "last_day": 183758,
+      "last_week": 1174163,
+      "last_month": 4898136,
+      "total": 120170972
     },
     {
       "package": "hub-sdk",
-      "last_day": 306,
-      "last_week": 1790,
-      "last_month": 6669,
-      "total": 1309395
+      "last_day": 296,
+      "last_week": 1818,
+      "last_month": 6704,
+      "total": 1309760
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 21,
-      "last_week": 599,
-      "last_month": 1487,
-      "total": 341463
+      "last_day": 31,
+      "last_week": 584,
+      "last_month": 1502,
+      "total": 341566
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 1,
-      "last_week": 38,
+      "last_day": 0,
+      "last_week": 35,
       "last_month": 99,
-      "total": 7699
+      "total": 7714
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 105680,
-      "last_week": 683892,
-      "last_month": 2870875,
-      "total": 9656161
+      "last_day": 102774,
+      "last_week": 664987,
+      "last_month": 2860372,
+      "total": 9770247
     }
   ]
 }
