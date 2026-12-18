@@ -1,27 +1,27 @@
 {
   "org": "ultralytics",
-  "total_stars": 141406,
-  "total_forks": 34015,
-  "total_issues": 25845,
-  "total_pull_requests": 19719,
-  "total_contributors": 1262,
+  "total_stars": 141443,
+  "total_forks": 34022,
+  "total_issues": 25848,
+  "total_pull_requests": 19774,
+  "total_contributors": 1265,
   "public_repos": 52,
-  "timestamp": "2026-12-17T02:16:59.884023Z",
+  "timestamp": "2026-12-18T02:16:29.489966Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64311,
-      "forks": 12100,
-      "issues": 13043,
-      "pull_requests": 8970,
-      "contributors": 520
+      "stars": 64340,
+      "forks": 12107,
+      "issues": 13046,
+      "pull_requests": 8998,
+      "contributors": 523
     },
     {
       "name": "yolov5",
-      "stars": 58378,
-      "forks": 17425,
+      "stars": 58380,
+      "forks": 17424,
       "issues": 9429,
-      "pull_requests": 3094,
+      "pull_requests": 3097,
       "contributors": 358
     },
     {
@@ -29,7 +29,7 @@
       "stars": 10658,
       "forks": 3398,
       "issues": 1827,
-      "pull_requests": 640,
+      "pull_requests": 644,
       "contributors": 56
     },
     {
@@ -42,10 +42,10 @@
     },
     {
       "name": "assets",
-      "stars": 721,
+      "stars": 722,
       "forks": 56,
       "issues": 9,
-      "pull_requests": 179,
+      "pull_requests": 182,
       "contributors": 20
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "name": "yolo-flutter-app",
-      "stars": 526,
+      "stars": 527,
       "forks": 178,
       "issues": 242,
       "pull_requests": 381,
@@ -98,15 +98,15 @@
     },
     {
       "name": "inference",
-      "stars": 250,
-      "forks": 36,
+      "stars": 251,
+      "forks": 37,
       "issues": 13,
-      "pull_requests": 693,
+      "pull_requests": 699,
       "contributors": 9
     },
     {
       "name": "yolo26",
-      "stars": 210,
+      "stars": 213,
       "forks": 25,
       "issues": 0,
       "pull_requests": 13,
@@ -125,7 +125,7 @@
       "stars": 143,
       "forks": 14,
       "issues": 7,
-      "pull_requests": 394,
+      "pull_requests": 395,
       "contributors": 12
     },
     {
@@ -133,7 +133,7 @@
       "stars": 137,
       "forks": 19,
       "issues": 13,
-      "pull_requests": 967,
+      "pull_requests": 968,
       "contributors": 16
     },
     {
@@ -149,7 +149,7 @@
       "stars": 110,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 560,
+      "pull_requests": 562,
       "contributors": 6
     },
     {
@@ -221,7 +221,7 @@
       "stars": 89,
       "forks": 9,
       "issues": 0,
-      "pull_requests": 13,
+      "pull_requests": 14,
       "contributors": 3
     },
     {
@@ -261,7 +261,7 @@
       "stars": 84,
       "forks": 4,
       "issues": 0,
-      "pull_requests": 56,
+      "pull_requests": 57,
       "contributors": 5
     },
     {
@@ -389,7 +389,7 @@
       "stars": 61,
       "forks": 3,
       "issues": 0,
-      "pull_requests": 13,
+      "pull_requests": 14,
       "contributors": 3
     },
     {
@@ -397,7 +397,7 @@
       "stars": 52,
       "forks": 0,
       "issues": 2,
-      "pull_requests": 65,
+      "pull_requests": 68,
       "contributors": 4
     },
     {
@@ -413,7 +413,7 @@
       "stars": 29,
       "forks": 3,
       "issues": 1,
-      "pull_requests": 199,
+      "pull_requests": 200,
       "contributors": 5
     },
     {
