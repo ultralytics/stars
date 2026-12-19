@@ -1,25 +1,25 @@
 {
   "org": "ultralytics",
-  "total_stars": 141443,
-  "total_forks": 34022,
-  "total_issues": 25848,
-  "total_pull_requests": 19774,
-  "total_contributors": 1265,
+  "total_stars": 141464,
+  "total_forks": 34020,
+  "total_issues": 25851,
+  "total_pull_requests": 19795,
+  "total_contributors": 1267,
   "public_repos": 52,
-  "timestamp": "2026-12-18T02:16:29.489966Z",
+  "timestamp": "2026-12-19T02:14:52.790035Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64340,
-      "forks": 12107,
-      "issues": 13046,
-      "pull_requests": 8998,
-      "contributors": 523
+      "stars": 64358,
+      "forks": 12109,
+      "issues": 13049,
+      "pull_requests": 9009,
+      "contributors": 525
     },
     {
       "name": "yolov5",
       "stars": 58380,
-      "forks": 17424,
+      "forks": 17419,
       "issues": 9429,
       "pull_requests": 3097,
       "contributors": 358
@@ -53,15 +53,15 @@
       "stars": 546,
       "forks": 111,
       "issues": 56,
-      "pull_requests": 298,
+      "pull_requests": 299,
       "contributors": 14
     },
     {
       "name": "yolo-flutter-app",
-      "stars": 527,
+      "stars": 528,
       "forks": 178,
       "issues": 242,
-      "pull_requests": 381,
+      "pull_requests": 382,
       "contributors": 30
     },
     {
@@ -93,7 +93,7 @@
       "stars": 258,
       "forks": 56,
       "issues": 0,
-      "pull_requests": 126,
+      "pull_requests": 127,
       "contributors": 8
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "name": "yolo26",
-      "stars": 213,
+      "stars": 215,
       "forks": 25,
       "issues": 0,
       "pull_requests": 13,
@@ -149,7 +149,7 @@
       "stars": 110,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 562,
+      "pull_requests": 563,
       "contributors": 6
     },
     {
@@ -397,7 +397,7 @@
       "stars": 52,
       "forks": 0,
       "issues": 2,
-      "pull_requests": 68,
+      "pull_requests": 70,
       "contributors": 4
     },
     {
@@ -405,15 +405,15 @@
       "stars": 49,
       "forks": 7,
       "issues": 31,
-      "pull_requests": 311,
+      "pull_requests": 312,
       "contributors": 9
     },
     {
       "name": "sdk",
       "stars": 29,
-      "forks": 3,
+      "forks": 4,
       "issues": 1,
-      "pull_requests": 200,
+      "pull_requests": 203,
       "contributors": 5
     },
     {

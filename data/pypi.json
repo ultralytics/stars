@@ -1,56 +1,56 @@
 {
-  "total_downloads": 367192914,
-  "total_last_month": 13371806,
-  "timestamp": "2026-12-18T02:16:39.980358Z",
+  "total_downloads": 367719362,
+  "total_last_month": 13257175,
+  "timestamp": "2026-12-19T02:15:05.264394Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 194649,
-      "last_week": 1265826,
-      "last_month": 5599644,
-      "total": 235244253
+      "last_day": 174338,
+      "last_week": 1253617,
+      "last_month": 5554045,
+      "total": 235461534
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 246,
-      "last_week": 1863,
-      "last_month": 5349,
-      "total": 348402
+      "last_day": 245,
+      "last_week": 2022,
+      "last_month": 5454,
+      "total": 350522
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 183758,
-      "last_week": 1174163,
-      "last_month": 4898136,
-      "total": 120170972
+      "last_day": 168872,
+      "last_week": 1175296,
+      "last_month": 4857234,
+      "total": 120366337
     },
     {
       "package": "hub-sdk",
-      "last_day": 296,
-      "last_week": 1818,
-      "last_month": 6704,
-      "total": 1309760
+      "last_day": 213,
+      "last_week": 1729,
+      "last_month": 6699,
+      "total": 1310147
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 31,
-      "last_week": 584,
-      "last_month": 1502,
-      "total": 341566
+      "last_day": 33,
+      "last_week": 582,
+      "last_month": 1507,
+      "total": 341716
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 0,
-      "last_week": 35,
-      "last_month": 99,
-      "total": 7714
+      "last_day": 3,
+      "last_week": 36,
+      "last_month": 102,
+      "total": 7772
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 102774,
-      "last_week": 664987,
-      "last_month": 2860372,
-      "total": 9770247
+      "last_day": 96078,
+      "last_week": 666750,
+      "last_month": 2832134,
+      "total": 9881334
     }
   ]
 }
