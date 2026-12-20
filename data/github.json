@@ -1,27 +1,27 @@
 {
   "org": "ultralytics",
-  "total_stars": 141464,
-  "total_forks": 34020,
-  "total_issues": 25851,
-  "total_pull_requests": 19795,
-  "total_contributors": 1267,
+  "total_stars": 141503,
+  "total_forks": 34023,
+  "total_issues": 25853,
+  "total_pull_requests": 19821,
+  "total_contributors": 1270,
   "public_repos": 52,
-  "timestamp": "2026-12-19T02:14:52.790035Z",
+  "timestamp": "2026-12-20T02:15:37.631338Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64358,
-      "forks": 12109,
-      "issues": 13049,
-      "pull_requests": 9009,
-      "contributors": 525
+      "stars": 64383,
+      "forks": 12112,
+      "issues": 13051,
+      "pull_requests": 9020,
+      "contributors": 527
     },
     {
       "name": "yolov5",
-      "stars": 58380,
+      "stars": 58388,
       "forks": 17419,
       "issues": 9429,
-      "pull_requests": 3097,
+      "pull_requests": 3098,
       "contributors": 358
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "name": "assets",
-      "stars": 722,
+      "stars": 723,
       "forks": 56,
       "issues": 9,
       "pull_requests": 182,
@@ -53,15 +53,15 @@
       "stars": 546,
       "forks": 111,
       "issues": 56,
-      "pull_requests": 299,
+      "pull_requests": 302,
       "contributors": 14
     },
     {
       "name": "yolo-flutter-app",
-      "stars": 528,
+      "stars": 530,
       "forks": 178,
       "issues": 242,
-      "pull_requests": 382,
+      "pull_requests": 386,
       "contributors": 30
     },
     {
@@ -98,15 +98,15 @@
     },
     {
       "name": "inference",
-      "stars": 251,
-      "forks": 37,
+      "stars": 252,
+      "forks": 38,
       "issues": 13,
       "pull_requests": 699,
       "contributors": 9
     },
     {
       "name": "yolo26",
-      "stars": 215,
+      "stars": 216,
       "forks": 25,
       "issues": 0,
       "pull_requests": 13,
@@ -133,7 +133,7 @@
       "stars": 137,
       "forks": 19,
       "issues": 13,
-      "pull_requests": 968,
+      "pull_requests": 972,
       "contributors": 16
     },
     {
@@ -149,7 +149,7 @@
       "stars": 110,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 563,
+      "pull_requests": 564,
       "contributors": 6
     },
     {
@@ -405,16 +405,16 @@
       "stars": 49,
       "forks": 7,
       "issues": 31,
-      "pull_requests": 312,
+      "pull_requests": 314,
       "contributors": 9
     },
     {
       "name": "sdk",
-      "stars": 29,
-      "forks": 4,
+      "stars": 30,
+      "forks": 3,
       "issues": 1,
       "pull_requests": 203,
-      "contributors": 5
+      "contributors": 6
     },
     {
       "name": "openapi",
