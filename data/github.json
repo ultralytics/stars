@@ -1,25 +1,25 @@
 {
   "org": "ultralytics",
-  "total_stars": 141503,
-  "total_forks": 34023,
+  "total_stars": 141529,
+  "total_forks": 34026,
   "total_issues": 25853,
-  "total_pull_requests": 19821,
-  "total_contributors": 1270,
+  "total_pull_requests": 19850,
+  "total_contributors": 1271,
   "public_repos": 52,
-  "timestamp": "2026-12-20T02:15:37.631338Z",
+  "timestamp": "2026-12-21T02:17:38.775087Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64383,
-      "forks": 12112,
+      "stars": 64402,
+      "forks": 12115,
       "issues": 13051,
-      "pull_requests": 9020,
-      "contributors": 527
+      "pull_requests": 9032,
+      "contributors": 528
     },
     {
       "name": "yolov5",
-      "stars": 58388,
-      "forks": 17419,
+      "stars": 58391,
+      "forks": 17417,
       "issues": 9429,
       "pull_requests": 3098,
       "contributors": 358
@@ -42,7 +42,7 @@
     },
     {
       "name": "assets",
-      "stars": 723,
+      "stars": 724,
       "forks": 56,
       "issues": 9,
       "pull_requests": 182,
@@ -53,7 +53,7 @@
       "stars": 546,
       "forks": 111,
       "issues": 56,
-      "pull_requests": 302,
+      "pull_requests": 304,
       "contributors": 14
     },
     {
@@ -61,7 +61,7 @@
       "stars": 530,
       "forks": 178,
       "issues": 242,
-      "pull_requests": 386,
+      "pull_requests": 389,
       "contributors": 30
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "name": "flickr_scraper",
-      "stars": 311,
+      "stars": 312,
       "forks": 66,
       "issues": 11,
       "pull_requests": 50,
@@ -90,18 +90,18 @@
     },
     {
       "name": "notebooks",
-      "stars": 258,
-      "forks": 56,
+      "stars": 259,
+      "forks": 57,
       "issues": 0,
       "pull_requests": 127,
       "contributors": 8
     },
     {
       "name": "inference",
-      "stars": 252,
+      "stars": 253,
       "forks": 38,
       "issues": 13,
-      "pull_requests": 699,
+      "pull_requests": 700,
       "contributors": 9
     },
     {
@@ -149,7 +149,7 @@
       "stars": 110,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 564,
+      "pull_requests": 565,
       "contributors": 6
     },
     {
@@ -181,7 +181,7 @@
       "stars": 97,
       "forks": 2,
       "issues": 7,
-      "pull_requests": 210,
+      "pull_requests": 211,
       "contributors": 7
     },
     {
@@ -197,7 +197,7 @@
       "stars": 95,
       "forks": 10,
       "issues": 1,
-      "pull_requests": 112,
+      "pull_requests": 113,
       "contributors": 5
     },
     {
@@ -245,7 +245,7 @@
       "stars": 85,
       "forks": 4,
       "issues": 1,
-      "pull_requests": 68,
+      "pull_requests": 69,
       "contributors": 4
     },
     {
@@ -253,7 +253,7 @@
       "stars": 85,
       "forks": 2,
       "issues": 0,
-      "pull_requests": 134,
+      "pull_requests": 135,
       "contributors": 5
     },
     {
@@ -397,7 +397,7 @@
       "stars": 52,
       "forks": 0,
       "issues": 2,
-      "pull_requests": 70,
+      "pull_requests": 71,
       "contributors": 4
     },
     {
@@ -405,15 +405,15 @@
       "stars": 49,
       "forks": 7,
       "issues": 31,
-      "pull_requests": 314,
+      "pull_requests": 317,
       "contributors": 9
     },
     {
       "name": "sdk",
       "stars": 30,
-      "forks": 3,
+      "forks": 4,
       "issues": 1,
-      "pull_requests": 203,
+      "pull_requests": 205,
       "contributors": 6
     },
     {
