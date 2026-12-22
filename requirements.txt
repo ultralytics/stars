@@ -1,8 +1,8 @@
 # Base
-pandas>=3.1.1
-PyGithub>=2.10.0
-tqdm>=4.70.1
-requests>=2.33.1
+pandas>=3.1.2
+PyGithub>=2.11.0
+tqdm>=4.70.2
+requests>=2.34.2
 
 # For Google Analytics
 packaging  # Python 3.13.7 does not bundle by default with setuptools
