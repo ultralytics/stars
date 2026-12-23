@@ -1,36 +1,36 @@
 {
   "property_id": "371754141",
-  "timestamp": "2026-12-22T02:17:28.380162Z",
+  "timestamp": "2026-12-23T02:16:58.076751Z",
   "periods": {
     "1d": {
-      "active_users": 917647,
-      "sessions": 5601825,
-      "events": 4870522221,
-      "avg_session_duration": 4087.035005049692
+      "active_users": 1295289,
+      "sessions": 6560268,
+      "events": 5095061722,
+      "avg_session_duration": 3443.462830062469
     },
     "7d": {
-      "active_users": 6996244,
-      "sessions": 42732058,
-      "events": 35618367136,
-      "avg_session_duration": 3672.9992999961446
+      "active_users": 6779024,
+      "sessions": 42815021,
+      "events": 35542231906,
+      "avg_session_duration": 3654.7582265070396
     },
     "30d": {
-      "active_users": 30347606,
-      "sessions": 209318901,
-      "events": 152156722038,
-      "avg_session_duration": 3099.4169852778127
+      "active_users": 30614642,
+      "sessions": 209845088,
+      "events": 152460699053,
+      "avg_session_duration": 3098.854250791235
     },
     "90d": {
-      "active_users": 77003278,
-      "sessions": 583409747,
-      "events": 438506547976,
-      "avg_session_duration": 3346.531836311134
+      "active_users": 77104903,
+      "sessions": 584986928,
+      "events": 438981889590,
+      "avg_session_duration": 3336.5321776214123
     },
     "365d": {
-      "active_users": 221615009,
-      "sessions": 2139402648,
-      "events": 1315300583860,
-      "avg_session_duration": 3232.980550418399
+      "active_users": 222235360,
+      "sessions": 2147267529,
+      "events": 1318311992277,
+      "avg_session_duration": 3225.0694694049953
     }
   }
 }
