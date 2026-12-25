@@ -1,56 +1,56 @@
 {
-  "total_downloads": 370068906,
-  "total_last_month": 13594822,
-  "timestamp": "2026-12-24T02:17:12.224349Z",
+  "total_downloads": 370575635,
+  "total_last_month": 13616905,
+  "timestamp": "2026-12-25T02:17:32.343492Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 182883,
-      "last_week": 1224817,
-      "last_month": 5658685,
-      "total": 236381828
+      "last_day": 179377,
+      "last_week": 1209545,
+      "last_month": 5655387,
+      "total": 236582339
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 134,
-      "last_week": 1621,
-      "last_month": 6270,
-      "total": 355555
+      "last_day": 89,
+      "last_week": 1464,
+      "last_month": 6303,
+      "total": 356244
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 177268,
-      "last_week": 1189751,
-      "last_month": 4986699,
-      "total": 121237519
+      "last_day": 173360,
+      "last_week": 1179353,
+      "last_month": 4998877,
+      "total": 121426157
     },
     {
       "package": "hub-sdk",
-      "last_day": 310,
-      "last_week": 1697,
-      "last_month": 7118,
-      "total": 1311438
+      "last_day": 288,
+      "last_week": 1689,
+      "last_month": 7148,
+      "total": 1311763
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 104,
-      "last_week": 320,
-      "last_month": 1631,
-      "total": 342611
+      "last_day": 116,
+      "last_week": 405,
+      "last_month": 1659,
+      "total": 342725
     },
     {
       "package": "ultralytics-autoimport",
       "last_day": 1,
-      "last_week": 6,
-      "last_month": 92,
-      "total": 7872
+      "last_week": 7,
+      "last_month": 81,
+      "total": 7890
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 106416,
-      "last_week": 723604,
-      "last_month": 2934327,
-      "total": 10432083
+      "last_day": 103418,
+      "last_week": 724248,
+      "last_month": 2947450,
+      "total": 10548517
     }
   ]
 }
