@@ -1,56 +1,56 @@
 {
-  "total_downloads": 370575635,
-  "total_last_month": 13616905,
-  "timestamp": "2026-12-25T02:17:32.343492Z",
+  "total_downloads": 371070738,
+  "total_last_month": 13579404,
+  "timestamp": "2026-12-26T02:16:17.471949Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 179377,
-      "last_week": 1209545,
-      "last_month": 5655387,
-      "total": 236582339
+      "last_day": 156451,
+      "last_week": 1191658,
+      "last_month": 5618461,
+      "total": 236779459
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 89,
-      "last_week": 1464,
-      "last_month": 6303,
-      "total": 356244
+      "last_day": 206,
+      "last_week": 1425,
+      "last_month": 6471,
+      "total": 356401
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 173360,
-      "last_week": 1179353,
-      "last_month": 4998877,
-      "total": 121426157
+      "last_day": 155972,
+      "last_week": 1166453,
+      "last_month": 4993395,
+      "total": 121610798
     },
     {
       "package": "hub-sdk",
-      "last_day": 288,
-      "last_week": 1689,
-      "last_month": 7148,
-      "total": 1311763
+      "last_day": 253,
+      "last_week": 1729,
+      "last_month": 7111,
+      "total": 1312058
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 116,
-      "last_week": 405,
-      "last_month": 1659,
-      "total": 342725
+      "last_day": 76,
+      "last_week": 448,
+      "last_month": 1630,
+      "total": 343030
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 1,
-      "last_week": 7,
+      "last_day": 0,
+      "last_week": 4,
       "last_month": 81,
-      "total": 7890
+      "total": 7896
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 103418,
-      "last_week": 724248,
-      "last_month": 2947450,
-      "total": 10548517
+      "last_day": 96010,
+      "last_week": 724180,
+      "last_month": 2952255,
+      "total": 10661096
     }
   ]
 }
