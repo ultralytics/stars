@@ -1,35 +1,35 @@
 {
   "org": "ultralytics",
-  "total_stars": 141672,
-  "total_forks": 34054,
-  "total_issues": 25860,
-  "total_pull_requests": 20015,
-  "total_contributors": 1283,
+  "total_stars": 141697,
+  "total_forks": 34047,
+  "total_issues": 25861,
+  "total_pull_requests": 20066,
+  "total_contributors": 1284,
   "public_repos": 52,
-  "timestamp": "2026-12-25T02:17:19.521105Z",
+  "timestamp": "2026-12-26T02:16:04.842822Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64526,
-      "forks": 12148,
-      "issues": 13057,
-      "pull_requests": 9098,
+      "stars": 64547,
+      "forks": 12147,
+      "issues": 13058,
+      "pull_requests": 9130,
       "contributors": 535
     },
     {
       "name": "yolov5",
-      "stars": 58397,
-      "forks": 17406,
+      "stars": 58395,
+      "forks": 17398,
       "issues": 9428,
-      "pull_requests": 3103,
+      "pull_requests": 3104,
       "contributors": 359
     },
     {
       "name": "yolov3",
-      "stars": 10657,
+      "stars": 10658,
       "forks": 3397,
       "issues": 1827,
-      "pull_requests": 648,
+      "pull_requests": 649,
       "contributors": 56
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "name": "inference",
-      "stars": 255,
+      "stars": 257,
       "forks": 41,
       "issues": 13,
       "pull_requests": 713,
@@ -106,7 +106,7 @@
     },
     {
       "name": "yolo26",
-      "stars": 220,
+      "stars": 222,
       "forks": 25,
       "issues": 0,
       "pull_requests": 13,
@@ -133,15 +133,15 @@
       "stars": 138,
       "forks": 19,
       "issues": 13,
-      "pull_requests": 975,
+      "pull_requests": 977,
       "contributors": 16
     },
     {
       "name": "llm",
-      "stars": 131,
+      "stars": 132,
       "forks": 6,
       "issues": 2,
-      "pull_requests": 124,
+      "pull_requests": 125,
       "contributors": 7
     },
     {
@@ -149,7 +149,7 @@
       "stars": 111,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 571,
+      "pull_requests": 572,
       "contributors": 6
     },
     {
@@ -157,7 +157,7 @@
       "stars": 110,
       "forks": 5,
       "issues": 3,
-      "pull_requests": 338,
+      "pull_requests": 339,
       "contributors": 12
     },
     {
@@ -181,7 +181,7 @@
       "stars": 97,
       "forks": 2,
       "issues": 7,
-      "pull_requests": 212,
+      "pull_requests": 213,
       "contributors": 7
     },
     {
@@ -197,7 +197,7 @@
       "stars": 95,
       "forks": 11,
       "issues": 1,
-      "pull_requests": 116,
+      "pull_requests": 117,
       "contributors": 5
     },
     {
@@ -237,7 +237,7 @@
       "stars": 86,
       "forks": 2,
       "issues": 0,
-      "pull_requests": 28,
+      "pull_requests": 29,
       "contributors": 3
     },
     {
@@ -245,7 +245,7 @@
       "stars": 85,
       "forks": 4,
       "issues": 1,
-      "pull_requests": 70,
+      "pull_requests": 71,
       "contributors": 4
     },
     {
@@ -275,17 +275,17 @@
     {
       "name": "mnist",
       "stars": 81,
-      "forks": 5,
+      "forks": 6,
       "issues": 0,
-      "pull_requests": 34,
-      "contributors": 3
+      "pull_requests": 36,
+      "contributors": 4
     },
     {
       "name": "pre-commit",
       "stars": 81,
       "forks": 1,
       "issues": 0,
-      "pull_requests": 35,
+      "pull_requests": 36,
       "contributors": 3
     },
     {
@@ -357,7 +357,7 @@
       "stars": 78,
       "forks": 1,
       "issues": 0,
-      "pull_requests": 26,
+      "pull_requests": 27,
       "contributors": 4
     },
     {
@@ -387,7 +387,7 @@
     {
       "name": "yolo11",
       "stars": 62,
-      "forks": 3,
+      "forks": 4,
       "issues": 0,
       "pull_requests": 14,
       "contributors": 3
@@ -405,7 +405,7 @@
       "stars": 50,
       "forks": 7,
       "issues": 31,
-      "pull_requests": 323,
+      "pull_requests": 324,
       "contributors": 9
     },
     {
@@ -413,7 +413,7 @@
       "stars": 30,
       "forks": 4,
       "issues": 1,
-      "pull_requests": 213,
+      "pull_requests": 215,
       "contributors": 6
     },
     {
@@ -421,7 +421,7 @@
       "stars": 27,
       "forks": 2,
       "issues": 0,
-      "pull_requests": 82,
+      "pull_requests": 83,
       "contributors": 4
     }
   ]
