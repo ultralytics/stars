@@ -1,28 +1,28 @@
 {
   "org": "ultralytics",
-  "total_stars": 141720,
-  "total_forks": 34052,
-  "total_issues": 25865,
-  "total_pull_requests": 20104,
-  "total_contributors": 1291,
+  "total_stars": 141738,
+  "total_forks": 34065,
+  "total_issues": 25874,
+  "total_pull_requests": 20149,
+  "total_contributors": 1304,
   "public_repos": 52,
-  "timestamp": "2026-12-27T02:17:00.688887Z",
+  "timestamp": "2026-12-28T02:18:29.900236Z",
   "repos": [
     {
       "name": "ultralytics",
-      "stars": 64563,
-      "forks": 12153,
-      "issues": 13061,
-      "pull_requests": 9157,
-      "contributors": 540
+      "stars": 64576,
+      "forks": 12163,
+      "issues": 13070,
+      "pull_requests": 9191,
+      "contributors": 549
     },
     {
       "name": "yolov5",
-      "stars": 58397,
-      "forks": 17398,
+      "stars": 58399,
+      "forks": 17400,
       "issues": 9428,
-      "pull_requests": 3104,
-      "contributors": 359
+      "pull_requests": 3105,
+      "contributors": 360
     },
     {
       "name": "yolov3",
@@ -45,7 +45,7 @@
       "stars": 726,
       "forks": 56,
       "issues": 9,
-      "pull_requests": 183,
+      "pull_requests": 184,
       "contributors": 20
     },
     {
@@ -66,19 +66,19 @@
     },
     {
       "name": "xview-yolov3",
-      "stars": 359,
+      "stars": 360,
       "forks": 58,
       "issues": 31,
-      "pull_requests": 56,
-      "contributors": 5
+      "pull_requests": 57,
+      "contributors": 6
     },
     {
       "name": "flickr_scraper",
       "stars": 312,
       "forks": 66,
       "issues": 11,
-      "pull_requests": 51,
-      "contributors": 4
+      "pull_requests": 52,
+      "contributors": 5
     },
     {
       "name": "hub",
@@ -98,7 +98,7 @@
     },
     {
       "name": "inference",
-      "stars": 258,
+      "stars": 259,
       "forks": 42,
       "issues": 13,
       "pull_requests": 714,
@@ -133,7 +133,7 @@
       "stars": 138,
       "forks": 19,
       "issues": 13,
-      "pull_requests": 978,
+      "pull_requests": 980,
       "contributors": 16
     },
     {
@@ -149,7 +149,7 @@
       "stars": 111,
       "forks": 6,
       "issues": 0,
-      "pull_requests": 573,
+      "pull_requests": 574,
       "contributors": 6
     },
     {
@@ -209,6 +209,14 @@
       "contributors": 4
     },
     {
+      "name": "yolov8",
+      "stars": 91,
+      "forks": 9,
+      "issues": 0,
+      "pull_requests": 14,
+      "contributors": 3
+    },
+    {
       "name": "functions-matlab",
       "stars": 90,
       "forks": 18,
@@ -217,20 +225,12 @@
       "contributors": 4
     },
     {
-      "name": "yolov8",
-      "stars": 90,
-      "forks": 9,
-      "issues": 0,
-      "pull_requests": 14,
-      "contributors": 3
-    },
-    {
       "name": "iSky",
       "stars": 88,
-      "forks": 6,
+      "forks": 7,
       "issues": 0,
-      "pull_requests": 29,
-      "contributors": 3
+      "pull_requests": 30,
+      "contributors": 4
     },
     {
       "name": "source-trace",
@@ -397,7 +397,7 @@
       "stars": 52,
       "forks": 0,
       "issues": 2,
-      "pull_requests": 77,
+      "pull_requests": 78,
       "contributors": 6
     },
     {
@@ -413,7 +413,7 @@
       "stars": 30,
       "forks": 4,
       "issues": 2,
-      "pull_requests": 217,
+      "pull_requests": 219,
       "contributors": 6
     },
     {
