@@ -1,56 +1,56 @@
 {
-  "total_downloads": 371950735,
-  "total_last_month": 13525000,
-  "timestamp": "2026-12-28T02:18:42.327739Z",
+  "total_downloads": 372352723,
+  "total_last_month": 13612150,
+  "timestamp": "2026-12-29T02:28:48.693732Z",
   "packages": [
     {
       "package": "ultralytics",
-      "last_day": 139708,
-      "last_week": 1197745,
-      "last_month": 5540730,
-      "total": 237119626
+      "last_day": 163497,
+      "last_week": 1172494,
+      "last_month": 5556659,
+      "total": 237275872
     },
     {
       "package": "ultralytics-actions",
-      "last_day": 188,
-      "last_week": 1263,
-      "last_month": 6411,
-      "total": 358195
+      "last_day": 260,
+      "last_week": 1204,
+      "last_month": 6413,
+      "total": 358848
     },
     {
       "package": "ultralytics-thop",
-      "last_day": 138327,
-      "last_week": 1174828,
-      "last_month": 4993220,
-      "total": 121936879
+      "last_day": 161712,
+      "last_week": 1150611,
+      "last_month": 5038021,
+      "total": 122085704
     },
     {
       "package": "hub-sdk",
-      "last_day": 266,
-      "last_week": 1899,
-      "last_month": 6966,
-      "total": 1312554
+      "last_day": 234,
+      "last_week": 1866,
+      "last_month": 7049,
+      "total": 1312890
     },
     {
       "package": "mkdocs-ultralytics-plugin",
-      "last_day": 63,
-      "last_week": 508,
-      "last_month": 1610,
-      "total": 343698
+      "last_day": 43,
+      "last_week": 492,
+      "last_month": 1623,
+      "total": 343809
     },
     {
       "package": "ultralytics-autoimport",
-      "last_day": 1,
+      "last_day": 0,
       "last_week": 7,
-      "last_month": 72,
-      "total": 7931
+      "last_month": 70,
+      "total": 7938
     },
     {
       "package": "ultralytics-platform",
-      "last_day": 86920,
-      "last_week": 728408,
-      "last_month": 2975991,
-      "total": 10871852
+      "last_day": 91400,
+      "last_week": 703994,
+      "last_month": 3002315,
+      "total": 10967662
     }
   ]
 }
