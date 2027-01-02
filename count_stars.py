@@ -8,7 +8,7 @@ Usage:
 
 import argparse
 import time
-from datetime import datetime
+from datetime import UTC, datetime
 
 import pandas as pd
 from github import Github  # pip install PyGithub
@@ -102,7 +102,7 @@ def run(
 
     # Parameters
     g = Github(token)  # create a GitHub instance
-    print(f"Counting stars for last {days:.1f} days from {datetime.now():%d %B %Y}\n")
+    print(f"Counting stars for last {days:.1f} days from {datetime.now(UTC):%d %B %Y}\n")
     pd.options.display.max_columns = None
 
     t, users, sleep = time.time(), [], 1.39
@@ -115,7 +115,7 @@ def run(
         try:
             pbar = tqdm(s, total=total, desc=r.full_name)
             for x in pbar:
-                dt = (datetime.now() - x.starred_at).total_seconds() / 86400
+                dt = (datetime.now(UTC) - x.starred_at).total_seconds() / 86400
                 if dt < days:
                     dates.append([x.starred_at, 1])
                     if save:
