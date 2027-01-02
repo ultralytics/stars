@@ -4,7 +4,6 @@
 
 Track GitHub stars, contributors, PyPI downloads, Google Analytics, Reddit, and Ultralytics Platform stats for [Ultralytics](https://github.com/ultralytics) projects.
 
-[![Ultralytics Actions](https://github.com/ultralytics/stars/actions/workflows/format.yml/badge.svg)](https://github.com/ultralytics/stars/actions/workflows/format.yml)
 [![Ultralytics Discord](https://img.shields.io/discord/1089800235347353640?logo=discord&logoColor=white&label=Discord&color=blue)](https://discord.com/invite/ultralytics)
 [![Ultralytics Forums](https://img.shields.io/discourse/users?server=https%3A%2F%2Fcommunity.ultralytics.com&logo=discourse&label=Forums&color=blue)](https://community.ultralytics.com)
 [![Ultralytics Reddit](https://img.shields.io/reddit/subreddit-subscribers/ultralytics?style=flat&logo=reddit&logoColor=white&label=Reddit&color=blue)](https://www.reddit.com/r/ultralytics/)
@@ -98,8 +97,7 @@ stars/
 │   └── summary.json       # Combined summary (updated daily)
 └── .github/workflows/
     ├── analytics.yml       # Daily analytics update
-    ├── cla.yml             # Contributor License Agreement check
-    └── format.yml          # Code formatting
+    └── cla.yml             # Contributor License Agreement check
 ```
 
 ## 📈 Historical Star Tracking
