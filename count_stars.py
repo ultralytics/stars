@@ -106,7 +106,7 @@ def run(
     pd.options.display.max_columns = None
 
     t, users, sleep = time.time(), [], 1.39
-    start = t - days * 86400
+    start = (t - days * 86400) // 86400 * 86400 + 86399  # end of the last UTC day before the window
     for repo in REPOS:
         r = g.get_repo(repo)
         n, page = 0, 1
