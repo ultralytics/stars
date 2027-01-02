@@ -106,49 +106,41 @@ def run(
     pd.options.display.max_columns = None
 
     t, users, sleep = time.time(), [], 1.39
+    start = t - days * 86400
     for repo in REPOS:
         r = g.get_repo(repo)
-        s = r.get_stargazers_with_dates().reversed
-        total = s.totalCount
-
-        dates = []
+        n, page = 0, 1
         try:
-            pbar = tqdm(s, total=total, desc=r.full_name)
-            for x in pbar:
-                dt = (datetime.now(UTC) - x.starred_at).total_seconds() / 86400
-                if dt < days:
-                    dates.append([x.starred_at, 1])
-                    if save:
-                        time.sleep(sleep)
-                        u = x.user
-                        if u.email is not None:
-                            users.append(
-                                [
-                                    r.full_name,
-                                    u.name,
-                                    u.company,
-                                    u.email,
-                                    u.location,
-                                    u.html_url,
-                                    u.followers,
-                                    x.starred_at,
-                                ]
-                            )
-                else:
-                    n = len(dates)
-                    s1 = f"{n} stars"
-                    s2 = f"({n / days:.1f}/day)"
-                    pbar.desc = f"{r.full_name:40s}{s1:12s}{s2:12s}"
+            # Star history is public and returns weeks of daily counts, newest first
+            while weeks := r.requester.requestJsonAndCheck("GET", f"{r.url}/stargazers/history", {"page": page})[1]:
+                n += sum(x for w in weeks for i, x in enumerate(w["days"]) if w["week"] + i * 86400 > start)
+                if weeks[-1]["week"] <= start:
                     break
+                page += 1
+            print(f"{r.full_name:40s}{f'{n} stars':12s}({n / days:.1f}/day)")
+
+            if save:  # GitHub only lists stargazers to repository admins and collaborators
+                for x in tqdm(r.get_stargazers_with_dates().reversed, total=n, desc=r.full_name):
+                    if x.starred_at.timestamp() <= start:
+                        break
+                    time.sleep(sleep)
+                    u = x.user
+                    if u.email is not None:
+                        users.append(
+                            [
+                                r.full_name,
+                                u.name,
+                                u.company,
+                                u.email,
+                                u.location,
+                                u.html_url,
+                                u.followers,
+                                x.starred_at,
+                            ]
+                        )
 
         except Exception as e:
             print(e)
-
-        df = pd.DataFrame(dates, columns=["date", "stars"])
-        df.date = pd.to_datetime(df.date)
-        # df.to_csv(f'dates_{r.name}.csv')
-        # dg = df.groupby(pd.Grouper(key='date', freq='1M')).sum()  # group by month
-        # dg = df.groupby(pd.Grouper(key='date', freq='1D')).sum()  # group by day
 
     print(f"Done in {time.time() - t:.1f}s")
     if save:
