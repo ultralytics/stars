@@ -120,7 +120,7 @@ python count_stars.py --token YOUR_GITHUB_TOKEN --days 30 --save
 
 - `--token`: GitHub Personal Access Token ([create one](https://github.com/settings/tokens))
 - `--days`: Number of trailing days to analyze (default: 30)
-- `--save`: Save user information to CSV (optional)
+- `--save`: Save user information to CSV (optional, only for repositories where you are an admin or collaborator)
 
 **Tracked repositories** are defined in `count_stars.py` and include:
 
@@ -135,10 +135,10 @@ Edit the `REPOS` list in `count_stars.py` to customize tracked repositories.
 ### Example Output
 
 ```
-Counting stars for last 30.0 days from 08 October 2025
+Counting stars for last 30.0 days from 02 January 2027
 
-ultralytics/ultralytics                 1572 stars  (52.4/day)  :   6%|▌         | 1572/46959 [00:16<04:15, 94.53it/s]
-ultralytics/yolov5                      391 stars   (13.0/day)  :   2%|▏         | 391/55572 [00:04<03:56, 85.86it/s]
+ultralytics/ultralytics                 829 stars   (27.6/day)
+ultralytics/yolov5                      132 stars   (4.4/day)
 ...
 ```
 
